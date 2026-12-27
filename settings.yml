@@ -1,4 +1,7 @@
-use_default_settings: true
+use_default_settings:
+  plugins:
+    remove:
+      - "searx.plugins.tracker_url_remover.SXNGPlugin"
 general:
   instance_name: "my-searxng"
   contact_url: "mailto:admin@example.com"
@@ -10,7 +13,4 @@ server:
   secret_key: "my_super_secret_random_key_12345"
   limiter: false
   image_proxy: true
-plugins:
-  searx.plugins.tracker_url_remover.SXNGPlugin:
-    active: false
-    
+  
